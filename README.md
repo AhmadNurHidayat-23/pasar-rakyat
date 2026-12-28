@@ -1,6 +1,6 @@
 # Pasar Rakyat
 
-Pengelolaan pedagang dan kios pasar. Prototipe portofolio independen, bukan aplikasi resmi pemerintah.
+Pengelolaan untuk pedagang dan kios pasar. Prototipe portofolio independen, bukan aplikasi resmi pemerintah.
 
 ## Fitur utama
 
